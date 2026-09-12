@@ -100,7 +100,7 @@ const apiKey = "YOUR_API_KEY";
 
 ## 👨‍💻 Author
 
-**Prince Lokesh**
+**Oleti Lokesh**
 
 🐙 GitHub: https://github.com/oletilokesh
 
